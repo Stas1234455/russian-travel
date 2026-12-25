@@ -1,0 +1,16 @@
+.place__link {
+  color: inherit;
+  font-size: 18px;
+  line-height: 22px;
+  overflow-wrap: anywhere;
+  transition: opacity .2s ease;
+}
+
+.place__link:hover {
+  opacity: .8;
+}
+
+.place__link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}

@@ -1,0 +1,23 @@
+.places {
+  display: grid;
+  gap: 80px;
+  width: calc(100% - 96px);
+  max-width: 984px;
+  margin: 92px auto 0;
+}
+
+@media (max-width: 1023px) {
+  .places {
+    width: calc(100% - 48px);
+    margin-top: 88px;
+    gap: 73px;
+  }
+}
+
+@media (max-width: 767px) {
+  .places {
+    width: 100%;
+    margin-top: 64px;
+    gap: 50px;
+  }
+}

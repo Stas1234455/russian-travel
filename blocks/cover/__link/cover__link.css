@@ -1,0 +1,34 @@
+.cover__link {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 8 / 5;
+  padding: 16px;
+  color: inherit;
+  text-align: center;
+  text-decoration: none;
+  background: center / cover no-repeat url("../../../images/cover-trains.jpg");
+}
+
+.cover__link::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #2a2c2f;
+  opacity: .3;
+  z-index: -1;
+  transition: opacity .25s ease;
+}
+
+.cover__link:hover::before,.cover__link:focus-visible::before {
+  opacity: .8;
+}
+
+.cover__link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}

@@ -1,0 +1,9 @@
+.place__title-word {
+  display: block;
+}
+
+@media (max-width: 767px) {
+  .place__title-word {
+    display: inline;
+  }
+}
